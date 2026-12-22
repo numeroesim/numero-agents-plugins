@@ -1,6 +1,6 @@
 {
   "name": "numero-agents",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Give Claude Code a real phone number: answer calls on your Numero number, check calls and usage, and set up your account, through the hosted Numero MCP server. Placing calls: coming soon.",
   "author": {
     "name": "Numero",
@@ -9,6 +9,7 @@
   "homepage": "https://phone-agents.numeroesim.com/connect/guides/claude-code-skill",
   "repository": "https://github.com/numeroesim/numero-agents-plugins",
   "license": "MIT",
+  "icon": "./assets/icon.png",
   "documentationUrl": "https://phone-agents.numeroesim.com/connect/docs/mcp-tools",
   "supportUrl": "https://www.numeroesim.com/contact-us",
   "privacyPolicyUrl": "https://www.numeroesim.com/privacy-policy",
