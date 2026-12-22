@@ -1,0 +1,21 @@
+{
+  "name": "numero-agents",
+  "owner": {
+    "name": "Numero",
+    "url": "https://numeroesim.com/connect"
+  },
+  "description": "Numero Agents plugins for Claude Code: a real phone number for your agent.",
+  "plugins": [
+    {
+      "name": "numero-agents",
+      "source": "./numero-agents",
+      "description": "Answer calls on your Numero number from Claude Code, through the hosted MCP server. Sign in from the browser, no key needed.",
+      "category": "communication",
+      "tags": [
+        "phone",
+        "voice",
+        "mcp"
+      ]
+    }
+  ]
+}

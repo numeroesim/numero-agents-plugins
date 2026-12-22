@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "numero": {
+      "type": "http",
+      "url": "${NUMERO_MCP_URL:-https://phone-agents.numeroesim.com/mcp}"
+    }
+  }
+}
