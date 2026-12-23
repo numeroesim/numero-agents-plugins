@@ -1,7 +1,7 @@
 {
   "name": "numero-agents",
-  "version": "0.3.3",
-  "description": "Give Claude Code a real phone number: answer calls on your Numero number, check calls and usage, and set up your account, through the hosted Numero MCP server. Placing calls: coming soon.",
+  "version": "0.3.4",
+  "description": "Give Claude Code a real phone number: answer and place calls on your Numero number, check calls and usage, and set up your account, through the hosted Numero MCP server. Placing calls needs calls out to be on for your account.",
   "author": {
     "name": "Numero",
     "url": "https://numeroesim.com/connect"

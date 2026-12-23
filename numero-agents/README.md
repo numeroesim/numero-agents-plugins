@@ -7,7 +7,7 @@ through the hosted Numero MCP server. The plugin installs three things at once:
 - the skill `numero-voice` (when and how to answer calls well);
 - six commands, from guided setup to answering calls.
 
-Placing calls is coming soon: until Numero turns calls out on for your account, `/numero-agents:call` says so and stops.
+Placing calls works on accounts where Numero has turned calls out on, to the countries it allows. On any other account, `/numero-agents:call` says so and stops.
 
 ## Install
 
